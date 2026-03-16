@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Project - SPU SIT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Kanit', sans-serif; background-color: #f8f9fa; }
+        
+        
+        .navbar { background-color: #3d2b3d; } 
+        .navbar-brand img { height: 40px; }
+        .text-pink { color: #e91e63; }
+
+        
+        .banner {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        
+        .movie-card img { height: 450px; object-fit: cover; }
+        
+       
+        .footer-dark { background-color: #212529; color: white; padding: 30px 0; }
+        .social-icon { width: 40px; height: 40px; margin: 0 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                SPU <span class="text-pink">SIT</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">ภาพยนตร์</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">ซูเปอร์ไนน์ อัจฉริยะพลิกโลก</a></li>
+                            <li><a class="dropdown-item" href="#">แผนปล้นซอมบี้เดือด</a></li>
+                            <li><a class="dropdown-item" href="#">ผจญโลกแวมไพร์มรณะ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#about">เกี่ยวกับเรา</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="banner">
+        <div class="container">
+            <h1 class="display-3 fw-bold">สัมผัสโลกของภาพยนตร์สุดมันส์</h1>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 movie-card shadow-sm border-0">
+                    <img src="images.jpg" class="card-img-top" alt="Movie 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">ซูเปอร์ไนน์ อัจฉริยะพลิกโลก</h5>
+                        <p class="text-muted small">เรื่องย่อของภาพยนตร์เรื่องนี้...</p>
+                        <button class="btn btn-primary px-4" data-bs-toggle="modal" data-bs-target="#modal1">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 movie-card shadow-sm border-0">
+                    <img src="images (1).jpg" class="card-img-top" alt="Movie 2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">แผนปล้นซอมบี้เดือด</h5>
+                        <p class="text-muted small">เรื่องย่อของภาพยนตร์เรื่องนี้...</p>
+                        <button class="btn btn-primary px-4" data-bs-toggle="modal" data-bs-target="#modal2">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 movie-card shadow-sm border-0">
+                    <img src="images (2).jpg" class="card-img-top" alt="Movie 3">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">ผจญโลกแวมไพร์มรณะ</h5>
+                        <p class="text-muted small">เรื่องย่อของภาพยนตร์เรื่องนี้...</p>
+                        <button class="btn btn-primary px-4" data-bs-toggle="modal" data-bs-target="#modal3">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container my-5 py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 bg-white p-5 shadow rounded">
+                <h3 class="text-center mb-4 fw-bold">ติดต่อเรา</h3>
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">ชื่อ-นามสกุล</label>
+                        <input type="text" class="form-control" placeholder="ระบุชื่อของคุณ">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">อีเมล</label>
+                        <input type="email" class="form-control" placeholder="name@example.com">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">ข้อความ</label>
+                        <textarea class="form-control" rows="4" placeholder="พิมพ์ข้อความของคุณ"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success px-5">ส่งข้อมูล</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-dark text-center">
+        <div class="container">
+            <h5 class="mb-4">© 2025 Movie By [68049541 Chayoot Panya]</h5>
+            <div class="d-flex justify-content-center mb-2">
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" class="social-icon"></a>
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" class="social-icon"></a>
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" class="social-icon"></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modal1" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Gundam Seed Freedom Special Edition</h5>
+                    <button type="button" class="btn-close" data-bs-close="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="images.jpg" class="img-fluid rounded mb-3">
+                    <div class="text-start">
+                        <p><strong>ชื่อภาพยนตร์:</strong> ซูเปอร์ไนน์ อัจฉริยะพลิกโลก </p>
+                        <p><strong>ผู้กำกับ:</strong> John Doe</p>
+                        <p><strong>นักแสดงนำ:</strong> Jane Doe, Jack Smith</p>
+                        <p><strong>เนื้อเรื่องย่อ:</strong> เนื้อหาจำลองเกี่ยวกับการแข่งขันและเบื้องหลังเวทีอันดุเดือด...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
